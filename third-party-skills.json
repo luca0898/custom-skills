@@ -52,5 +52,49 @@
         "git_blob": "ca5f8482c6ce9d634615c3c56cdf5465d42cc15c"
       }
     ]
+  },
+  {
+    "name": "caveman",
+    "source": "https://github.com/JuliusBrussee/caveman",
+    "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+    "source_path": "skills/caveman",
+    "license": "Apache-2.0 (prior MIT notice retained)",
+    "modified": true,
+    "upstream_files": [
+      {
+        "path": "skills/caveman/SKILL.md",
+        "git_blob": "9a94044529e5ee1576361c891b4a271504518e6f"
+      },
+      {
+        "path": "LICENSE",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "path": "LICENSE-MIT",
+        "git_blob": "d8c0ee8a752aeb14ee42044c3238e191f7571ac6"
+      },
+      {
+        "path": "NOTICE",
+        "git_blob": "facca3ea671d88d314156d4db7fbe536694948fa"
+      }
+    ],
+    "files": [
+      {
+        "path": "skills/caveman/SKILL.md",
+        "git_blob": "5d10c87c83e7d1cdc37327dbc935eb0c50102d21"
+      },
+      {
+        "path": "skills/caveman/LICENSE",
+        "git_blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      {
+        "path": "skills/caveman/LICENSE-MIT",
+        "git_blob": "d8c0ee8a752aeb14ee42044c3238e191f7571ac6"
+      },
+      {
+        "path": "skills/caveman/NOTICE",
+        "git_blob": "facca3ea671d88d314156d4db7fbe536694948fa"
+      }
+    ]
   }
 ]

@@ -8,6 +8,7 @@ reuse them across projects without duplicating instructions.
 
 | Skill | Purpose |
 | --- | --- |
+| [caveman](skills/caveman/SKILL.md) | Optional phase-scoped concise agent chat; off during reviews, persisted artifacts, QA and ambiguity. Complements RTK without filtering evidence. |
 | [openspec-review](skills/openspec-review/SKILL.md) | Read-only review of OpenSpec proposals before implementation, including structural validation, requirements, design, task coverage and a readiness verdict. |
 | [openspec-implementation-review](skills/openspec-implementation-review/SKILL.md) | Read-only review of an implemented OpenSpec change against its requirements, tasks, tests and evidence; use before archive or merge. |
 | [agent-context-handoff](skills/agent-context-handoff/SKILL.md) | Create or resume a compact evidence-based developer handoff between agent sessions; use after implementation, context reset or before resuming a dependent task. |
@@ -31,7 +32,7 @@ reuse them across projects without duplicating instructions.
 | [godot-3d-prop-integration](skills/godot-3d-prop-integration/SKILL.md) | Import or replace Blender/GLB props in Godot 4 while preserving scale, pivots, material ownership, collision openings and existing interactions. Use for authored furniture, fixtures and hero props. |
 | [godot-performance-workflows](skills/godot-performance-workflows/SKILL.md) | Diagnose and improve Godot 4 frame hitches, procedural construction, resource loading, navigation and rendering costs with comparable measurements and behavior-preserving checks. Use for measured performance work; do not lower visual settings without user intent or evidence. |
 
-The OpenSpec review and handoff skills are language- and framework-independent; Godot and game-specific workflows are opt-in. See [third-party provenance](THIRD_PARTY.md) for two MIT skill imports.
+The OpenSpec review and handoff skills are language- and framework-independent; Godot and game-specific workflows are opt-in. See [third-party provenance](THIRD_PARTY.md) for the two MIT imports and the adapted Apache-2.0 Caveman skill.
 
 The review skill is language- and framework-independent. It adapts to the
 target project's conventions, whether it is an Android app, .NET API, Java
@@ -177,3 +178,7 @@ done
 ```
 
 For a portable team repo, vendor the chosen folders at a recorded commit or use a pinned submodule instead of absolute symlinks. Do not load all skills into every prompt.
+
+## Optional Caveman
+
+Install the complete `skills/caveman/` directory alongside selected skills in `.agents/skills/` (OpenCode and Codex). Explicitly load it for a permitted phase only; it stays off by default and ends at the phase boundary. Keep specifications, code, documentation, independent reviews and evidence in normal prose. No installer or proxy is needed. Compare normal versus Caveman on matched tasks, model/effort, context, RTK configuration and acceptance criteria; record input/output/cached/reasoning tokens when the provider exposes them, duration, retries and pass/fail. Report total savings only after measuring end-to-end and checking equivalent quality.
