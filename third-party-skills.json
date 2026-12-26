@@ -1,0 +1,56 @@
+[
+  {
+    "name": "godot-3d-prop-integration",
+    "source": "https://github.com/TheMarco/godot-game-skills",
+    "commit": "06c2366a90ed6f5a286583e069c8358a351696d8",
+    "source_path": "skills/godot-3d-prop-integration",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "skills/godot-3d-prop-integration/LICENSE",
+        "git_blob": "90268aeb9ce0f26ec6bb4782b62d914f0b193025"
+      },
+      {
+        "path": "skills/godot-3d-prop-integration/SKILL.md",
+        "git_blob": "edfe01b26117bbc0144bbb2b0dc38bdcecabbd78"
+      },
+      {
+        "path": "skills/godot-3d-prop-integration/agents/openai.yaml",
+        "git_blob": "8b05a612572c8e30b9fb86ac36bbbc5a61741943"
+      },
+      {
+        "path": "skills/godot-3d-prop-integration/references/prop_checklist.md",
+        "git_blob": "2584e012592f3cd94182b58ae7ac83de2fdcc8a4"
+      }
+    ]
+  },
+  {
+    "name": "godot-performance-workflows",
+    "source": "https://github.com/TheMarco/godot-game-skills",
+    "commit": "06c2366a90ed6f5a286583e069c8358a351696d8",
+    "source_path": "skills/godot-performance-workflows",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "skills/godot-performance-workflows/LICENSE",
+        "git_blob": "90268aeb9ce0f26ec6bb4782b62d914f0b193025"
+      },
+      {
+        "path": "skills/godot-performance-workflows/SKILL.md",
+        "git_blob": "d5ce80bb40ccfcec7cfe537df9437ac39435cfe4"
+      },
+      {
+        "path": "skills/godot-performance-workflows/agents/openai.yaml",
+        "git_blob": "ff6010ab941834145b4a938405caf993bde78f32"
+      },
+      {
+        "path": "skills/godot-performance-workflows/references/measurement.md",
+        "git_blob": "0c7a01befdee2202ece3fbae227df4e238c2ef32"
+      },
+      {
+        "path": "skills/godot-performance-workflows/scripts/compare_timings.py",
+        "git_blob": "ca5f8482c6ce9d634615c3c56cdf5465d42cc15c"
+      }
+    ]
+  }
+]
